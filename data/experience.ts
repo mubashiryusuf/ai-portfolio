@@ -1,0 +1,53 @@
+export const experience: {
+  role: string;
+  company: string;
+  period: string;
+  current?: boolean;
+  points: string[];
+}[] = [
+  {
+    role: "Full-Stack Developer",
+    company: "Consultancy Outfit",
+    period: "Apr 2022 - Present",
+    current: true,
+    points: [
+      "Web apps with React, Next.js, Vue, TypeScript",
+      "APIs with Node.js, NestJS, MongoDB",
+      "React Native apps",
+      "AI agents and agentic workflows with Claude",
+    ],
+  },
+  {
+    role: "React JS Developer",
+    company: "CDOX",
+    period: "Apr 2021 - Mar 2022",
+    points: ["Responsive React apps", "Reusable components", "Performance optimization"],
+  },
+  {
+    role: "Junior Front End Developer",
+    company: "CDOX",
+    period: "Jan 2021 - Apr 2021",
+    points: ["HTML, CSS, Bootstrap, PHP", "30+ PSD designs converted to responsive templates"],
+  },
+  {
+    role: "Front End Developer Intern",
+    company: "System Junctions",
+    period: "Jul 2020 - Dec 2020",
+    points: ["User-friendly web interfaces", "QA testing", "Front-end performance"],
+  },
+];
+
+export const education: { title: string; school: string; period: string; note?: string }[] = [
+  {
+    title: "BS Computer Science",
+    school: "Minhaj University Lahore",
+    period: "2017 - 2021",
+    note: "CGPA 3.4/4",
+  },
+  { title: "ICS", school: "Islamia College Civil Lines", period: "2015 - 2016" },
+  {
+    title: "Matriculation",
+    school: "LDA Model Boys Higher Secondary School",
+    period: "2013 - 2015",
+  },
+];

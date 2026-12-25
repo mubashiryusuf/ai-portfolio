@@ -1,0 +1,31 @@
+.card {
+  background: transparent !important;
+  border-radius: 24px !important;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-strong);
+}
+
+.card-icon-wrap {
+  width: 84px;
+  height: 84px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(110, 231, 249, 0.16), rgba(124, 147, 255, 0.12));
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.card-icon-media {
+  width: 56px !important;
+  height: 56px !important;
+  object-fit: contain !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
