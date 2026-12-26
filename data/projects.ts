@@ -53,6 +53,20 @@ export const projects: Project[] = [
       alt: "Laser Cuts home page in black and gold with a banner for name-engraved acrylic cash envelopes",
     },
   },
+  {
+    slug: "the-shack",
+    name: "The Shack",
+    tagline: "Restaurant ordering website",
+    description:
+      "An online ordering site for a burger and pizza restaurant in Park View City, Lahore. Customers can browse the menu and deals, order without an account, choose a pickup time, look up their order and pay at the counter.",
+    stack: ["Next.js", "React"],
+    url: "https://the-shack-store.netlify.app",
+    screenshot: {
+      src: "/projects/the-shack.webp",
+      srcSmall: "/projects/the-shack-720.webp",
+      alt: "The Shack home page with a double smash burger on a purple and orange background and the headline “Smashed to order”",
+    },
+  },
 ];
 
 export type EarlierProject = {
