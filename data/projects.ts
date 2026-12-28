@@ -18,11 +18,11 @@ export const projects: Project[] = [
     description:
       "A platform with several products, including E Inspect, Well Being, L&D and Assurance Pack, available on the web, Google Play and the App Store. I work on its web and mobile apps.",
     stack: ["React", "React Native", "NestJS", "MongoDB"],
-    url: "https://app.compliancesheet.co.uk",
+    url: "https://compliancesheet.co.uk",
     screenshot: {
       src: "/projects/compliance-sheet.webp",
       srcSmall: "/projects/compliance-sheet-720.webp",
-      alt: "Compliance Sheet sign-in page with illustrated characters for each of its products",
+      alt: "Compliance Sheet home page with the headline “Compliance in real time” beside cards showing audit and risk status",
     },
   },
   {

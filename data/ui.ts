@@ -50,6 +50,7 @@ export const ui = {
   visit: "Visit",
   stack: "Stack",
   current: "Current",
+  careerPath: "How my role grew",
   education: "Education",
   techStack: "Tech stack",
   pauseMarquee: "Pause scrolling",

@@ -1,20 +1,46 @@
+/** One step of growth inside a single job, listed oldest first. */
+export type CareerStage = {
+  title: string;
+  summary: string;
+  skills: string[];
+  /** Shown above the title when set, e.g. "2022 - 2023". */
+  period?: string;
+};
+
 export const experience: {
   role: string;
   company: string;
   period: string;
   current?: boolean;
-  points: string[];
+  points?: string[];
+  stages?: CareerStage[];
 }[] = [
   {
     role: "Full-Stack Developer",
     company: "Consultancy Outfit",
     period: "Apr 2022 - Present",
     current: true,
-    points: [
-      "Web apps with React, Next.js, Vue, TypeScript",
-      "APIs with Node.js, NestJS, MongoDB",
-      "React Native apps",
-      "AI agents and agentic workflows with Claude",
+    stages: [
+      {
+        title: "Front-End Developer",
+        summary: "Started on the front end, building web interfaces.",
+        skills: ["Front end", "Web interfaces"],
+      },
+      {
+        title: "React & Next.js",
+        summary: "Moved on to building full web apps.",
+        skills: ["React", "Next.js", "Vue", "TypeScript"],
+      },
+      {
+        title: "Full-Stack",
+        summary: "Took on the backend and APIs as well.",
+        skills: ["Node.js", "NestJS", "MongoDB"],
+      },
+      {
+        title: "AI & Mobile Apps",
+        summary: "Added mobile apps, AI agents and agentic workflows.",
+        skills: ["React Native", "Claude", "AI agents"],
+      },
     ],
   },
   {

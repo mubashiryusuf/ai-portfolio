@@ -2,6 +2,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { education, experience } from "@/data/experience";
 import { ui } from "@/data/ui";
+import { CareerPath } from "./CareerPath";
 import { Timeline } from "./Timeline";
 
 export function Experience() {
@@ -10,7 +11,7 @@ export function Experience() {
       <div className="container-page">
         <Timeline>
           <ol className="space-y-14">
-            {experience.map(({ role, company, period, current, points }) => (
+            {experience.map(({ role, company, period, current, points, stages }) => (
               <li key={`${role}-${period}`} data-timeline-item className="relative">
                 <span
                   aria-hidden="true"
@@ -20,7 +21,9 @@ export function Experience() {
                       : "border-accent-3 bg-bg"
                   }`}
                 />
-                <Reveal className="grid gap-x-12 gap-y-4 lg:grid-cols-[1fr_1.1fr]">
+                <Reveal
+                  className={stages ? "" : "grid gap-x-12 gap-y-4 lg:grid-cols-[1fr_1.1fr]"}
+                >
                   <div>
                     <h3 className="text-2xl sm:text-3xl">{role}</h3>
                     <p className="mt-2 text-lg">{company}</p>
@@ -33,11 +36,14 @@ export function Experience() {
                       )}
                     </p>
                   </div>
-                  <ul className="list-disc space-y-2 pl-5 text-muted marker:text-accent-3 lg:pt-1">
-                    {points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
+                  {points && (
+                    <ul className="list-disc space-y-2 pl-5 text-muted marker:text-accent-3 lg:pt-1">
+                      {points.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  )}
+                  {stages && <CareerPath stages={stages} />}
                 </Reveal>
               </li>
             ))}
